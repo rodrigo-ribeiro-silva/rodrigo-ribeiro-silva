@@ -1,16 +1,29 @@
+![Capa de Rodrigo Ribeiro Silva](capa-linkedin-github.jpg)
+
 # Olá, eu sou Rodrigo Ribeiro Silva 👋
 
-Desenvolvedor autodidata desde 2020, focado em **PHP, Laravel e MySQL**. Construo e mantenho sistemas em produção, com desenvolvimento assistido por IA como parte do meu fluxo de trabalho.
+## Apresentação
+
+Desenvolvedor autodidata desde 2020, focado em **PHP, Laravel e MySQL**.
+
+Construo e mantenho sistemas em produção, com desenvolvimento assistido por IA como parte do meu fluxo de trabalho.
 
 Atualmente em Duque de Caxias, RJ, Brasil, em processo de mudança para o Porto, Portugal.
 
 ## Projetos em produção
 
 ### [PagPay](https://pagpay.co)
-Plataforma de pagamentos Pix com API REST, webhooks e painel de gestão.
+
+- Plataforma de pagamentos Pix
+- API REST
+- Webhooks
+- Painel de gestão
 
 ### [AnexyHub](https://anexyhub.website)
-Loja/plataforma de sistemas e bots com checkout Pix e entrega automatizada.
+
+- Loja/plataforma de sistemas e bots
+- Checkout Pix
+- Entrega automatizada
 
 ## Outros sistemas que desenvolvo
 
@@ -22,7 +35,9 @@ Loja/plataforma de sistemas e bots com checkout Pix e entrega automatizada.
 
 ## Stack
 
-`PHP` · `Laravel` · `MySQL` · `JavaScript` · `HTML` · `CSS` · `Git` · `API REST` · `Webhooks` · `Pix`
+- **Backend:** `PHP` · `Laravel` · `MySQL`
+- **Frontend:** `JavaScript` · `HTML` · `CSS`
+- **Integrações e ferramentas:** `Git` · `API REST` · `Webhooks` · `Pix`
 
 ## Contacto
 
