@@ -1,6 +1,6 @@
-![Capa de Rodrigo Ribeiro Silva](capa-linkedin-github.jpg)
+![Capa de Rodrigo Ribeiro](capa-linkedin-github.jpg)
 
-# Olá, eu sou Rodrigo Ribeiro Silva 👋
+# Olá, eu sou Rodrigo Ribeiro 👋
 
 ## Apresentação
 
@@ -8,7 +8,7 @@ Desenvolvedor autodidata desde 2020, focado em **PHP, Laravel e MySQL**.
 
 Construo e mantenho sistemas em produção, com desenvolvimento assistido por IA como parte do meu fluxo de trabalho.
 
-Atualmente em Duque de Caxias, RJ, Brasil, em processo de mudança para o Porto, Portugal.
+Em processo de mudança para Portugal.
 
 ## Projetos em produção
 
@@ -42,5 +42,5 @@ Atualmente em Duque de Caxias, RJ, Brasil, em processo de mudança para o Porto,
 ## Contacto
 
 - 📧 E-mail: [emaildorodrigorj@gmail.com](mailto:emaildorodrigorj@gmail.com)
-- 💼 LinkedIn: [Rodrigo Ribeiro Silva](https://www.linkedin.com/in/rodrigo-ribeiro-silva-780137458/)
+- 💼 LinkedIn: [Rodrigo Ribeiro](https://www.linkedin.com/in/rodrigo-ribeiro-780137458/)
 - 🌐 Website: [pagpay.co](https://pagpay.co)
